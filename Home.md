@@ -1,1 +1,1 @@
-Welcome to the Note wiki!
+* [2021/11/05](2021/11/05.md)
