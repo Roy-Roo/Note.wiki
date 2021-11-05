@@ -1,1 +1,2 @@
-Welcome to the Note wiki!
+# 日記
+
