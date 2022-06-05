@@ -1,4 +1,4 @@
-# Linux
+# LinuxNote
 
 * [第一章](note1.md)
 * [第二章](note2.md)
