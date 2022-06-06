@@ -20,4 +20,6 @@
 
 > 指令 : 
 ```
-主機 
+主機1 : ifconfig enp0s8
+主機2 : ping 主機1的enp0s8的inet 
+```
