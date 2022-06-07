@@ -34,9 +34,7 @@ vim /etc/sysconfig/selinux
 
 > 補充 : 
 
-    * 關閉server : 
-```
-指令 : systemctl enable httpd 
-```
+    * 關閉server : systemctl enable httpd 
+
 
 
