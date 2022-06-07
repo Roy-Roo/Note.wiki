@@ -30,5 +30,13 @@ vim /etc/sysconfig/selinux
 
    * 指令 : systemctl start httpd
 
+> 5.在瀏覽器輸入enp0s8的inet當作IP
+
+> 補充 : 
+
+    * 關閉server : 
+```
+指令 : systemctl enable httpd 
+```
 
 
