@@ -61,7 +61,7 @@ reboot
 shutdown -r(reboot)
 ```
 
-   * 進入資料夾 : 
+   * 切換目錄 : 
 ```
 cd
 ```
