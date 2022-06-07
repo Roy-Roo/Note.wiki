@@ -7,3 +7,18 @@
 > 3.在遠端桌面連線輸入剛剛的IPV4+埠號就可以連上
 
    * 相互連線的主機要在同一個區域網路上面
+
+# 建立Linux網頁伺服器
+
+> 1.安裝Apache
+
+   * 指令 : yum -y install httpd
+
+> 2.關閉SELinux
+
+   * 指令 : 
+```
+setenforce 0
+vim /etc/sysconfig/selinux
+```
+
