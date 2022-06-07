@@ -36,5 +36,10 @@ vim /etc/sysconfig/selinux
 
    * 關閉server : systemctl enable httpd
 
-
+   * 在網頁中加入字串 : 
+```
+1.創建任意名稱的.htm檔
+2.將htm檔移到伺服器的html資料夾內 : mv .htm /var/www/html
+3.在瀏覽器輸入enp0s8的inet/檔名.html當作IP
+```
 
