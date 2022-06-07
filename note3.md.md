@@ -22,3 +22,13 @@ setenforce 0
 vim /etc/sysconfig/selinux
 ```
 
+> 3.設定防火牆
+
+   * 指令 : firewall-cmd --add-port=80/tcp --permanent
+
+> 4.運行server
+
+   * 指令 : systemctl start httpd
+
+
+
