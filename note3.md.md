@@ -43,3 +43,40 @@ vim /etc/sysconfig/selinux
 3.在瀏覽器輸入enp0s8的inet/檔名.html當作IP
 ```
 
+> 補充 : 
+
+   * 篩選 :
+```
+linux:grep
+windows:findstr
+```
+
+   * 關機的指令:
+```
+power off
+halt -p(pause)
+shutdown -h(halt)
+重新啟動:
+reboot
+shutdown -r(reboot)
+```
+
+   * 進入資料夾 : 
+```
+cd
+```
+
+   * 看到檔案的更多資訊 : 
+```
+ls -l
+```
+
+   * 加上可執行權限 : 
+```
+chmod +x
+```
+
+   * 鼠標卡在虛擬機介面中無法離開 :
+```
+按一下右邊的ctrl
+``` 
