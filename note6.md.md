@@ -22,6 +22,26 @@
 指令 : cd /mnt
 ```
 
+> 2.FAT32類型mount到Linux
+
+   * 安裝套件
+```
+指令 : yum install ntfs-3g
+
+如果不行先執行 yum install -y epel-release 再執行上面的
+```
+
+   * 掛載
+```
+指令 : mount -t ntfs-3g" /dev/sdc /mnt
+```
+
+   * 卸載(離開/mnt才能執行)
+```
+指令 : cd ..
+指令 : umount /mnt
+```
+
 # 補充
 
 > sudo -l 可以讓使用者知道他是否具有切換成超級使用者的權利,及他可以執行那些超級使用的指令
