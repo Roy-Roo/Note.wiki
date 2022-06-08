@@ -1,5 +1,9 @@
 # USB掛載到Linux上
 
+> 掛載的地方 : mnt、media、run
+
+   * 在media資料夾中使用umount media會顯示資料夾忙碌中不給卸載
+
 > 1.NTFS類型mount到Linux
 
    * 確認是否有掛載到
@@ -55,3 +59,13 @@
 ？  代表一个字符
 [ ]  中间为字符组合，仅匹配其中任一一个字符
 ```
+
+> linux中使用硬碟:切割partiotion>格式化format>掛載mount
+
+> cd ~+ PWD
+
+> cd ~- OLDPWD
+
+> passwd參數 : --stdin非互動模式,能快速建立多個帳號密碼
+
+> centos UID 用1000做分界 有些是用500
