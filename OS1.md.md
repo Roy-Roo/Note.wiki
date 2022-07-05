@@ -55,5 +55,5 @@
    * 資源 : 
 
 ```
-cpu 、 memory 、 dish 、I/O device
+cpu 、 memory 、 dish 、 I/O device
 ```
