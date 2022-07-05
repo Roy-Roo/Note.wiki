@@ -4,4 +4,4 @@
 
 > 組成 :
 
-   * 1. 硬體(Hardware)
+   * 硬體(Hardware)
