@@ -57,3 +57,17 @@
 ```
 cpu 、 memory 、 dish 、 I/O device
 ```
+
+   * 如何公平有效分配資源 :
+
+> 2.控制程式(Control Program) : 
+
+   * 控制各式I/O設備 、 各使用者程式執行
+
+   * 管控使用者程式 、 避免system error或程式不當執行(ex.無窮迴圈)
+
+### 作業系統定義 : 
+
+> 1.扮演user與hardware之中介角色,提供執行環境讓user可方便,有效的執行程式
+
+> 2. 管理
