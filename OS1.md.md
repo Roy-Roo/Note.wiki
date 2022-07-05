@@ -107,3 +107,11 @@ cpu   disk controller          usb controller       graphics adapter
                          |
                       memory       
 ```
+
+> 說明 : 
+
+   * 由1個/多個cpu,多個controller組成,以common bus彼此連結,進行memory存取
+
+   * 每個device必有對其負責的device controller
+
+   * cpu與所有的controller可並行執行,共同競爭memory cycle
