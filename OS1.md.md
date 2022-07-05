@@ -80,6 +80,15 @@ cpu 、 memory 、 dish 、 I/O device
 
    * 提供user一個方便執行程式的環境
 
-   * 扮演resource allocator(公平有效處理資源分配)
+   * 扮演resource allocator
 
-   * 扮演control program(避免程式發生錯誤,造成程式crash ; 提供api處理I/O device的存取控制)
+```
+公平有效處理資源分配
+```
+
+   * 扮演control program
+
+```
+避免程式發生錯誤,造成程式crash
+提供api處理I/O device的存取控制
+```
