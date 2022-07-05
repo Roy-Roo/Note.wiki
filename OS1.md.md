@@ -1,4 +1,4 @@
-# 概論
+# 概論 : 
 
 ### 電腦系統元件 : 
 
@@ -91,4 +91,19 @@ cpu 、 memory 、 dish 、 I/O device
 ```
 1.避免程式發生錯誤,造成程式crash
 2.提供api處理I/O device的存取控制
+```
+
+# 電腦系統組織 : 
+
+### 架構圖 : 
+
+```
+         disks             mouse  keyboard  printer    monitor  
+           |                   \    |       /            | 
+cpu   disk controller          usb controller       graphics adapter
+|          |                        |                    |
+|__________|________________________|____________________|
+              common bus |
+                         |
+                      memory       
 ```
