@@ -70,4 +70,16 @@ cpu 、 memory 、 dish 、 I/O device
 
 > 1.扮演user與hardware之中介角色,提供執行環境讓user可方便,有效的執行程式
 
-> 2. 管理
+> 2.管理hardware的軟體;提供硬體控制,分配資源的功能
+
+> 3.Kernel(核心) : 
+
+   * 一個永遠處於執行狀態的程式
+
+> 4.目的(purpose) : 
+
+   * 提供user一個方便執行程式的環境
+
+   * 扮演resource allocator(公平有效處理資源分配)
+
+   * 扮演control program(避免程式發生錯誤,造成程式crash ; 提供api處理I/O device的存取控制)
