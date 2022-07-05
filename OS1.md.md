@@ -89,6 +89,6 @@ cpu 、 memory 、 dish 、 I/O device
    * 扮演control program
 
 ```
-避免程式發生錯誤,造成程式crash
-提供api處理I/O device的存取控制
+1.避免程式發生錯誤,造成程式crash
+2.提供api處理I/O device的存取控制
 ```
