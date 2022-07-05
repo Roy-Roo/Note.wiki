@@ -15,3 +15,14 @@
 > 2.抽象觀點(上到下) : 
 
    * User > Application Program > Operating System > Hardware
+
+### 使用者觀點 : 
+
+> 1.按使用者介面分類 : 
+
+   * 個人電腦(PC) : 
+```
+設計理念為 : 容易使用 、 執行效能高(優於資源使用率)
+```
+
+> 2.
