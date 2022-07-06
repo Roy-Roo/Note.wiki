@@ -124,4 +124,8 @@ cpu   disk controller          usb controller       graphics adapter
 
 > 存放位置 : 
 
-   * ROM```Read Only Memory```(唯讀記憶體) ; eeprom```Electrically-Erasable Programmable Read-Only Memory```(電子抹除式可複寫唯讀記憶體) ; firmware(韌體)
+   * ROM```Read Only Memory```(唯讀記憶體)
+
+   * eeprom```Electrically-Erasable Programmable Read-Only Memory```(電子抹除式可複寫唯讀記憶體)
+
+   * firmware(韌體)
