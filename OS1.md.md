@@ -120,4 +120,4 @@ cpu   disk controller          usb controller       graphics adapter
 
 > 定義 : 
 
-   * 電腦啟動時所執行的第一支程式,負責系統初始化(system initialization)作業
+   * 電腦啟動時所執行的第一支程式,負責系統初始化```(system initialization)```作業
