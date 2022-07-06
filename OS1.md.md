@@ -142,4 +142,8 @@ cpu   disk controller          usb controller       graphics adapter
 
 > 方法 : 
 
-   * 找出 OS.kernal 在 Disk 中的存放位置
+   * 找出 OS.kernal 在 Disk 中的存放位置, 將其載入 memory
+
+> OS何時開始提供服務 : 
+
+   * kernal被載入且開始執行後
