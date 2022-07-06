@@ -115,3 +115,4 @@ cpu   disk controller          usb controller       graphics adapter
    * 每個device必有對其負責的device controller
 
    * cpu與所有的controller可並行執行,共同競爭memory cycle,故須採用memory controller,保證memory存取之同步性(排隊)
+
