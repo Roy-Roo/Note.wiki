@@ -116,3 +116,8 @@ cpu   disk controller          usb controller       graphics adapter
 
    * cpu與所有的controller可並行執行,共同競爭memory cycle,故須採用memory controller,保證memory存取之同步性(排隊)
 
+### Bootstrap Program(引導開機 程序)(ex. AMI BIOS ; AWARD BIOS) : 
+
+> 定義 : 
+
+   * 電腦啟動時所執行的第一支程式,負責系統初始化(system initialization)作業
