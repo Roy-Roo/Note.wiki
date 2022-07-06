@@ -58,7 +58,7 @@
 cpu 、 memory 、 dish 、 I/O device
 ```
 
-   * 如何公平有效分配資源 :
+   * 如何公平有效分配資源
 
 > 2.控制程式(Control Program) : 
 
