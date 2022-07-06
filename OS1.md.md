@@ -29,19 +29,19 @@
    * 大型主機(Main Frame) : 
 
 ```
-設計理念為 : 資源使用率最大化 、 確保所有可用的cpu, time, memory, I/O可被有效利用 、 確保無user占用資源超過分配量
+設計理念為 : 資源使用率最大化 、 確保所有可用的 cpu, time, memory, I/O可被有效利用 、 確保無 user 占用資源超過分配量
 ```
 
    * 工作站或伺服器 : 
 
 ```
-設計理念為 : 兼顧user的可用性與資源利用率
+設計理念為 : 兼顧 user 的可用性與資源利用率
 ```
 
    * 手提式電腦 : 
 
 ```
-設計理念為 : 提升user的可用性(電池的續航力)
+設計理念為 : 提升 user 的可用性(電池的續航力)
 ```
 
 > 2.無使用者觀點 :
@@ -64,13 +64,13 @@ cpu 、 memory 、 dish 、 I/O device
 
    * 控制各式I/O設備 、 各使用者程式執行
 
-   * 管控使用者程式 、 避免system error或程式不當執行(ex.無窮迴圈)
+   * 管控使用者程式 、 避免 system error 或程式不當執行(ex.無窮迴圈)
 
 ### 作業系統定義 : 
 
-> 1.扮演user與hardware之中介角色,提供執行環境讓user可方便,有效的執行程式
+> 1.扮演 user 與 hardware 之中介角色, 提供執行環境讓 user 可方便, 有效的執行程式
 
-> 2.管理hardware的軟體;提供硬體控制,分配資源的功能
+> 2.管理 hardware的軟體 ; 提供硬體控制, 分配資源的功能
 
 > 3.Kernel(核心) : 
 
@@ -78,19 +78,19 @@ cpu 、 memory 、 dish 、 I/O device
 
 > 4.目的(purpose) : 
 
-   * 提供user一個方便執行程式的環境
+   * 提供 user 一個方便執行程式的環境
 
-   * 扮演resource allocator
+   * 扮演 resource allocator
 
 ```
 公平有效處理資源分配
 ```
 
-   * 扮演control program
+   * 扮演 control program
 
 ```
-1.避免程式發生錯誤,造成程式crash
-2.提供api處理I/O device的存取控制
+1.避免程式發生錯誤 ,造成程式 crash
+2.提供 api 處理 I/O device 的存取控制
 ```
 
 # 電腦系統組織 : 
@@ -110,17 +110,17 @@ cpu   disk controller          usb controller       graphics adapter
 
 > 說明 : 
 
-   * 由1個/多個cpu,多個controller組成,以common bus彼此連結,進行memory存取
+   * 由1個/多個 cpu, 多個 controller 組成, 以 common bus 彼此連結, 進行 memory 存取
 
-   * 每個device必有對其負責的device controller
+   * 每個 device 必有對其負責的 device controller
 
-   * cpu與所有的controller可並行執行,共同競爭memory cycle,故須採用memory controller,保證memory存取之同步性(排隊)
+   * cpu 與所有的 controller 可並行執行,共同競爭 memory cycle, 故須採用 memory controller, 保證 memory 存取之同步性(排隊)
 
 ### Bootstrap Program(引導開機 程序)(ex. AMI BIOS ; AWARD BIOS) : 
 
 > 定義 : 
 
-   * 電腦啟動時所執行的第一支程式,負責系統初始化```system initialization```作業
+   * 電腦啟動時所執行的第一支程式,負責系統初始化 ```system initialization``` 作業
 
 > 存放位置 : 
 
@@ -129,3 +129,17 @@ cpu   disk controller          usb controller       graphics adapter
    * eeprom```Electrically-Erasable Programmable Read-Only Memory```(電子抹除式可複寫唯讀記憶體)
 
    * firmware(韌體)
+
+> 初始化作業 : 
+
+   * 對cpu register, device controller 與 memory 進行初始化(清空記憶體內容, 設為0X00)
+
+> 設計目標 : 
+
+   * 需知道如何載入作業系統
+
+   * 需知道如何啟動系統執行
+
+> 方法 : 
+
+   * 找出 OS.kernal 在 Disk 中的存放位置
