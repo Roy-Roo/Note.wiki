@@ -120,4 +120,8 @@ cpu   disk controller          usb controller       graphics adapter
 
 > 定義 : 
 
-   * 電腦啟動時所執行的第一支程式,負責系統初始化```(system initialization)```作業
+   * 電腦啟動時所執行的第一支程式,負責系統初始化```system initialization```作業
+
+> 存放位置 : 
+
+   * ROM```Read Only Memory```(唯讀記憶體) ; eeprom```Electrically-Erasable Programmable Read-Only Memory```(電子抹除式可複寫唯讀記憶體) ; firmware(韌體)
