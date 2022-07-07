@@ -147,3 +147,19 @@ cpu   disk controller          usb controller       graphics adapter
 > OS何時開始提供服務 : 
 
    * kernal被載入且開始執行後
+
+### CPU 與 I/O Device 的溝通方式 : 
+
+> 定義 : 
+
+   * 當 cpu 送出指令到 I/O device 請求處理, cpu 如何得知 I/O device 已完成指令
+
+> 方式 : 
+
+   * 1.Polling (輪詢) : 
+
+```
+cpu 定期詢問 I/O device 是否已完成作業或是需要服務
+```
+
+   * 2.
