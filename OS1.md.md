@@ -185,3 +185,15 @@ cpu 定期詢問 I/O device 是否已完成作業或是需要服務
    * 由 hardware (I/O device) 發出的中斷訊號, 用來告知 cpu, 作業是否已完成
 
    * Ex. 印表機完成列印會通知 cpu
+
+> 軟體中斷 (software interrupt ; trap ; exception) : 
+
+   * 因使用者執行程式(提出I/O request), 發出 system call, 除0與非法記憶體存取, 而產生的中斷訊號, 此時 cpu 控制權由 OS 奪走
+
+```
+合法 : 提出I/O request ; 發出 system call
+
+非法 : 除0 ; 非法記憶體存取
+```
+
+   * Ex. Linux 使用 sys_open 進行檔案開啟
