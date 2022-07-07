@@ -160,6 +160,28 @@ cpu   disk controller          usb controller       graphics adapter
 
 ```
 cpu 定期詢問 I/O device 是否已完成作業或是需要服務
+
+由 cpu 主動發出訊號給 I/O device
 ```
 
-   * 2.
+   * 2. Interrupt (中斷) : 
+
+```
+當 I/O device 一旦完成作業, 則發出訊號通知 cpu
+
+由 I/O device 主動通知 cpu
+```
+
+###  Interrupt (中斷) : 
+
+> 定義 : 
+
+   * 當事件發生時, 由硬體或軟體對 cpu 發出訊號, 要求 cpu 暫停手上工作, 立即處理中斷事件
+
+   * 當 cpu 完成中斷事件, 則方才被暫停作業恢復執行
+
+> 硬體中斷 (interrupt ; hardware interrupt) : 
+
+   * 由 hardware (I/O device) 發出的中斷訊號, 用來告知 cpu, 作業是否已完成
+
+   * Ex. 印表機完成列印會通知 cpu
