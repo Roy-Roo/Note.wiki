@@ -204,4 +204,4 @@ cpu 定期詢問 I/O device 是否已完成作業或是需要服務
 
    * 當 cpu 收到 interrupt request, 則立即停止手邊作業, 儲存目前工作狀態 ```state save```
 
-   * 
+   * 跳到 ISR ```Interrupt Service Routine``` 的開始位置
