@@ -202,4 +202,4 @@ cpu 定期詢問 I/O device 是否已完成作業或是需要服務
 
 > 說明 : 
 
-   * 
+   * 當 cpu 收到 interrupt request, 則立即停止手邊作業
