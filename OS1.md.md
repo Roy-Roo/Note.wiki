@@ -207,3 +207,21 @@ cpu 定期詢問 I/O device 是否已完成作業或是需要服務
    * 跳到 ISR ```Interrupt Service Routine``` 的開始位置, 檢查中斷資訊 (取得中斷的號碼[0 ~ 255], 取得對應號碼之 ISR 的執行位置) 執行對應之 ISR
 
    * 當 ISR 執行完, 則 cpu 恢復先前暫停作業 ```state restore```
+
+> 時序圖 : 
+
+```
+                                   I/O request        transfer done
+                                       |                   |
+                                       |                   |收到interrupt
+     user process executing        ----|-------------------|-----------     ----
+cpu                                    |                   |           |   |
+     I/O interrupt processing          |                   |state save ---- state restore
+                                       |                   |    處理interrupt(執行ISR)
+---------------------------------------------------------------------
+                                       |指令傳送 delay      |
+               idle                ----|--                 |----
+I/O device                             |  |    資料傳送     |
+            transfering                |   ---------------- 
+                                         收到I/O request    完成I/O request, 發出interrupt
+```
