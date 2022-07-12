@@ -225,3 +225,15 @@ I/O device                             |  |    資料傳送     |
             transfering                |   ----------------|
                                          收到I/O request    完成I/O request, 發出interrupt
 ```
+
+> 如何快速找到 ISR
+
+   * 採用interrupt vector(中斷向量) : 
+
+```
+1.使用一個指標陣列存放所有 ISR 的執行位址
+
+2.當中斷發生, 檢查中斷資訊 (取出中斷號碼), 查詢 interrupt vector, 取得對應之ISR位址
+
+3.由於 interrupt vector 存放 low memory
+```
