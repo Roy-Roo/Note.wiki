@@ -222,6 +222,6 @@ cpu                                    |                   |           |   |
                                        |指令傳送 delay      |
                idle                ----|--                 |----
 I/O device                             |  |    資料傳送     |
-            transfering                |   ---------------- 
+            transfering                |   ----------------|
                                          收到I/O request    完成I/O request, 發出interrupt
 ```
