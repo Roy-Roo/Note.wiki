@@ -313,3 +313,54 @@ non-volatile   |   SSD (Solid State Drive)|   ⬇        ⬇        ⬇
 ```
 device controller 直接將資料寫入記憶體
 ```
+
+> DMA (Direct Memory Access) : 
+
+   * 目的 : 
+
+```
+需要大量資料傳輸
+
+Ex. Disk I/O
+```
+
+   * interrupt-driven I/O 僅可處理少量資料傳輸, 若資料量大, 則會產生大量中斷, 造成 cpu 資源耗費, 傳送效率低下
+
+```
+Ex. 鍵盤
+```
+
+   * 方式 : 
+
+```
+1. device controller 直接將控制器 buffer 資料搬入 memory, 不透過 cpu 進行資料傳遞
+
+2. device controller 必須在 DMA 開始與結束, 以中斷通知 cpu 
+```
+
+   * 架構 : 
+
+```
+<====interrupt-driven I/O (少量資料 chacater device[keyboard;mouse])====>
+/          |       I/O request      |                                   \
+/          |<-----------------------|       (memory controller處理同步)  \
+/          |      data movement     |     | instruction execution cycle |   
+I/O device |<---------------------->| cpu |<--------------------------->| memory |
+|          |       interrupt        |     |        data movement        |        | 
+|          |----------------------->|     |<--------------------------->|        |
+|                                                                                |
+|                         DMA(block device[disk I/O])                            |
+<-------------------------------------------------------------------------------->
+```
+
+   * 分析 : 
+
+```
+優點 : 
+
+   1. 減少資料傳遞中斷的次數
+
+   2. 避免大量資料傳遞, 降低 cpu 效能
+
+   3. 適用於大量資料(block device [disk])傳遞
+```
