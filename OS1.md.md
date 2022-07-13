@@ -400,3 +400,85 @@ ex. 鍵盤控制器
 
 ex. 溫度控制器
 ```
+
+### 多處理器系統 : 
+
+> 定義 : 
+
+   * 系統具有2個以上 cpu, 共用 common bus ; block ; memory ; I/O device
+
+   * 又稱 : 
+
+```
+平行系統 parallel system
+
+緊密耦合系統 tightly-coupled system
+```
+
+> 類型 : 
+
+   * Asymmetric Multiprocessing (非對稱多工) : 
+
+```
+處理器彼此為主從關係(master-slave relationship)
+
+每個處理器都有自己負責的特定工作
+
+Master cpu 負責接受收 OS 請求, 將工作指派給 slave cpu 執行
+```
+
+   * Symmetric Multiplexing (對稱多工) :
+
+```
+處理器彼此無主從關係
+
+每個處理器能接收 OS 的工作
+
+優點 : 多個 cpu 同時執行, 但效能不會大幅降低
+
+缺點 : 
+
+   1. 需 I/O 傳遞, 保證資料可正確的送達指定的 cpu 
+
+   2. 避免 cpu 閒置, 造成其他 cpu 負擔過重(解決方法 : 允許 process 與 resource 可在處理器之間移轉 [動態共用]), 
+```
+
+> 優點 : 
+
+   * increased throughput (提升產能)
+
+```
+throughput : 單位時間處理的工作量
+
+增加 cpu 可在相同時間完成轉移工作
+
+N 個 cpu 可提升效率必小於 N 倍 (WHY : 因需花時間處理共用資源的競爭問題)
+```
+
+   * economy of scale (規模經濟)
+
+```
+共用資源的花費較單一 cpu 少
+```
+
+   * increased reliability (提升可靠度)
+
+```
+1個 cpu 失效, 不會造成系統中斷, 僅處理速度降低 (WHY : 其他 cpu 會分擔失效 cpu 的工作)
+```
+
+> fault tolerant (容錯): 
+
+   * 定義 : 
+
+```
+graceful degradation (系統持續提供服務的能力與系統硬體層級成正比)
+
+容錯系統 : 按 graceful degradation 設計之系統, 保證當某個硬體失效時, 系統仍能運作
+
+ex. HP nonstop
+
+  push            / busy cpu 將工作移出給 idle cpu 處理
+{       migration
+  pull            \ idle cpu 將工作從 busy cpu 移入
+```
