@@ -288,3 +288,28 @@ non-volatile   |   SSD (Solid State Drive)|   ⬇        ⬇        ⬇
                |   Tape                   |   大       低       慢 
 ```
 
+### I/O structure : 
+
+> Device Controller : 
+
+   * 控制 device 透過 common bus 傳送訊息給 cpu
+
+   * 擁有自己的 buffer 與 special-purpose register, 以此進行資料傳遞
+
+   * OS 透過 device driver 與 device controller 溝通
+
+> I/O 方式 (I/O Controller 如何傳資料) : 
+
+   * interrupt-driven I/O
+
+```
+發送給中斷給 cpu 
+
+藉 cpu 將資料寫入 memory
+```
+
+   * DMA : Direct Memory Access
+
+```
+device controller 直接將資料寫入記憶體
+```
