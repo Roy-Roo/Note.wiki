@@ -226,7 +226,7 @@ I/O device                             |  |    資料傳送     |
                                          收到I/O request    完成I/O request, 發出interrupt
 ```
 
-> 如何快速找到 ISR
+> 如何快速找到 ISR : 
 
    * 採用interrupt vector(中斷向量) : 
 
@@ -237,3 +237,7 @@ I/O device                             |  |    資料傳送     |
 
 3.由於 interrupt vector 存放 low memory
 ```
+
+> 如何在中斷完成後復原 : 
+
+   * 中斷發生時, 將被中斷的指令的位址 (return address), 放入 system stack ```First in ; Last out```
