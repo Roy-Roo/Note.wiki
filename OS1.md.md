@@ -374,3 +374,29 @@ I/O device |<---------------------->| cpu |<--------------------------->| memory
 
    2. 可能會暫停行程的執行, 因 DMA 作業與 cpu 執行(執行 process)會共同競爭 memory cycle, 
 ```
+
+# 電腦系統結構 : 
+
+### 單處理器系統 : 
+
+> 定義 : 
+
+   * 系統僅有一個 cpu ```general-purpose processor``` , 並包含多個 special-purpose processor(如 device controller)
+
+   * Ex. PC ; tablet ; phone
+
+> 特殊用途處理器 : 
+
+   * 僅執行有限指令集, 無法執行 user program
+
+   * 類型 : 
+
+```
+1. 協助 OS 工作 
+
+ex. 鍵盤控制器
+
+2. 獨立運作
+
+ex. 溫度控制器
+```
