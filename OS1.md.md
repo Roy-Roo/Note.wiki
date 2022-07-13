@@ -241,3 +241,19 @@ I/O device                             |  |    資料傳送     |
 > 如何在中斷完成後復原 : 
 
    * 中斷發生時, 將被中斷的指令的位址 (return address), 放入 system stack ```First in ; Last out```
+
+   * 若 ISR 執行中, 修改了 cpu 狀態, 則必須保有被中斷前的狀態
+
+```
+state save
+```
+
+   * 中斷完成後, 恢復 cpu 原先狀態, 再將 return address 放入 program counter 
+
+```
+state restore
+```
+
+```
+program counter : 存放 cpu 下次執行指令的記憶體位址
+```
