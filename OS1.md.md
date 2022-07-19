@@ -482,3 +482,43 @@ ex. HP nonstop
 {       migration
   pull            \ idle cpu 將工作從 busy cpu 移入
 ```
+
+# 作業系統運作 : 
+
+### 雙模式運作 Dual-Mode Operation : 
+
+> 定義 : 
+
+   * user mode : 
+
+```
+mode-bit = 1
+```
+
+   * kernel mode : 
+
+```
+mode-bit = 0 -> 預設 初始值
+```
+
+   * 區分作業系統程式碼```kernel mode```與使用者程式碼```user mode```的執行
+
+   * mode bit :
+
+```
+為 cpu 中的一個 register, 為 cpu 中的一個特殊硬體
+``` 
+
+> 各種狀態下的 mode bit 值 : 
+
+```
+狀態                    |   mode bit     
+
+系統啟動                 |      0
+                        
+載入 OS                 |       0
+
+執行 user program       |       1
+                       
+執行 interrupt / trap   |       0
+```
