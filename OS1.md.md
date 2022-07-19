@@ -521,4 +521,5 @@ mode-bit = 0 -> 預設 初始值
 執行 user program       |       1
                        
 執行 interrupt / trap   |       0
+(特權指令, OS 執行)
 ```
