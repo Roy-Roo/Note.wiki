@@ -528,7 +528,7 @@ mode-bit = 0 -> 預設 初始值
 
 ```
  (user program)       (open file)
-   user mode       1. user process executing : issue(發出) a system call           3. return from OS (由上次被中斷處恢復執行)
+   user mode       1. user process executing : issue(發出) a system call                          3. return from OS (由上次被中斷處恢復執行)
                                     
 -------------------------------產生 trap (mode bit 由1 -> 0)[由OS修改]-------------------------return from system call complete (mode bit 由0 -> 1)-------
 
