@@ -540,4 +540,20 @@ mode-bit = 0 -> 預設 初始值
 
 > 系統運作過程 : 
 
-   * 
+   * 系統啟動 : 
+
+```
+硬體在 kernel mode (0) 下載入 OS
+```
+
+   * 啟動完成 : 
+
+```
+硬體切回 user mode 開始執行 user program
+```
+
+   * 發生 interrupt / trap [希望 OS 接手處理] : 
+
+```
+硬體進行 mode switch 由 user mode switch to kernel mode [OS 可奪取 cpu 控制權]
+```
