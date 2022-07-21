@@ -557,3 +557,19 @@ mode-bit = 0 -> 預設 初始值
 ```
 硬體進行 mode switch 由 user mode switch to kernel mode [OS 可奪取 cpu 控制權]
 ```
+
+   * 分析 : 
+
+```
+優點 : 
+
+      1. 保護 OS : 避免 user program 破壞 OS
+      
+      2. 保護 user program : 避免 user program 互相干擾
+
+缺點 : 
+
+      1. 需 cpu 支援 mode-bit 硬體
+      
+      2. mode switch 會造成 cpu 的負擔 (降低 cpu utilization [cpu utilization = 實際執行程式時間 / 總 cpu 時間])
+```
