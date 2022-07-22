@@ -573,3 +573,25 @@ mode-bit = 0 -> 預設 初始值
       
       2. mode switch 會造成 cpu 的負擔 (降低 cpu utilization [cpu utilization = 實際執行程式時間 / 總 cpu 時間])
 ```
+
+> 特權指令 privileged instruction : 
+
+   * 定義 : 
+
+```
+1. 機器指令 
+
+2. 可直接控制 I/O 設備, 記憶體存取 (fopen, fread, fwrite, fclose, malloc)
+
+3. 若不當使用, 會造成 system crash -> 必須限制特權指令在 kernel mode 下執行 (OS)
+```
+
+   * 如何限制特權指令的使用 : 
+
+```
+1. 只能在 kernel mode 下運作
+
+2. 只有 OS 才可執行, 確保 OS 隨時可取回系統控制權
+
+3. 若 user program (user mode)執行特權指令, 將被 cpu(硬體) 視為非法存取, 此時產生 trap, 將 cpu 控制權交給 OS
+```
