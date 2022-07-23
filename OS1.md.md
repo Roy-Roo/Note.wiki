@@ -633,3 +633,39 @@ timer 發出中斷訊號的時間週期為可變```variable timer```或固定```
 ```
 控管 user program 執行時間, 避免 user program 執行過久
 ```
+
+### System Call 系統呼叫 : 
+
+> 定義 : 
+
+   * 提供一套使用 OS 服務的介面, 通常從 C 或 assembly 實作
+
+> API ```Application Programming Interface``` : 
+
+   * 一組提供給 program 使用的函式, 讓應用程式可執行 system call
+
+   * API 定義 function 使用時應傳入的 parameter(參數) 與完成時的 return value
+
+   * 使用 API 好處 : 
+
+```
+program portable : 程式撰寫一次, 可在不同系統執行
+
+API 較 system call 容易使用
+
+隱藏 OS 介面(具有較佳的保護)
+```
+
+> system call interface : 
+
+   * system call 的介面 (函式)
+
+   * 負責攔截 API 的呼叫, 轉成呼叫對應的作業系統呼叫函式
+
+   * system call table
+
+```
+每個 system call 對應一個號碼, 故 system call interface 依據號碼對 system call table 查表, 取得 system call 執行位址
+
+執行完成後, 取得 return value
+```
