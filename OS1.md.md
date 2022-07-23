@@ -595,3 +595,7 @@ mode-bit = 0 -> 預設 初始值
 
 3. 若 user program (user mode)執行特權指令, 將被 cpu(硬體) 視為非法存取, 此時產生 trap, 將 cpu 控制權交給 OS
 ```
+
+### Timer (Hardware) : 
+
+>
