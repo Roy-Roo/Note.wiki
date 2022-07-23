@@ -598,4 +598,38 @@ mode-bit = 0 -> 預設 初始值
 
 ### Timer (Hardware) : 
 
->
+> 定義 : 
+
+   * 一種特殊硬體
+
+   * timer interrupt 
+
+```
+達一固定時間, 則 timer 對電腦發出中斷訊號
+```
+
+   * timer interval 
+
+```
+timer 發出中斷訊號的時間週期為可變```variable timer```或固定```fired timer```
+```
+
+> Variable Timer : 
+
+   * timer interval 為可變值
+
+   * 製作方法 : 
+
+```
+使用固定頻率時脈(clock tick)與計數器(counter)
+
+由 OS 設定計數器值
+
+當 clock tick 產生時, 則 counter 減1, 當 counter 為0, 則發出 timer interrupt
+```
+
+   * 用途 : 
+
+```
+控管 user program 執行時間, 避免 user program 執行過久
+```
