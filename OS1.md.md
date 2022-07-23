@@ -662,7 +662,7 @@ API 較 system call 容易使用
 
    * 負責攔截 API 的呼叫, 轉成呼叫對應的作業系統呼叫函式
 
-   * system call table
+   * system call table : 
 
 ```
 每個 system call 對應一個號碼, 故 system call interface 依據號碼對 system call table 查表, 取得 system call 執行位址
