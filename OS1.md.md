@@ -682,3 +682,18 @@ memory block (or table) | 將參數以 FIFO 次序放入 memory   | 無
 memory stack            | 將參數以 LIFO 次序放入 memory   | 無
 ```
 
+### 作業系統結構 (簡單結構) : 
+
+> 定義 : 
+
+   * 無完整定義的 OS
+
+   * 開始為小型、簡單、有限制的系統
+
+   * 但後來的功能擴展超出原先規劃
+
+> 案例 : 
+
+   * MS-POS
+
+   * LINUX
