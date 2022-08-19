@@ -745,3 +745,35 @@ layer N : 使用者層
 
 運作上較無效率 (ineffecncy), 與非分層結構的 OS 相比較, 可能產生較長的系統呼叫 (generate a long system call)
 ```
+
+### Microkernels (在 kernel 中功能最少): 
+
+> 定義 : 
+
+   * 提供最少功能的核心
+
+   * 僅必要原件留存於核心, 以 kernel-mode 執行, 其餘非必要原件留存於使用者空間, 以 user-mode 執行
+
+   * 提供最少的 process 與 memory 管理, 通訊功能
+
+   * 提供 message-passing 機制
+
+```
+負責處理 user process 與 user-mode 非必要原件間的通訊, 讓 user program 可使用 user-mode 的 OS 服務 (非必要原件之功能)
+```
+
+> 分析 : 
+
+   * 優點 : 
+
+```
+易維護與擴張 OS 功能
+
+安全性較高 (多數功能為非必要原件, 以 user-mode 執行, 非必要原件執行失效, 不會造成 system crash)
+```
+
+   * 缺點 : 
+
+```
+效能較單一核心(簡單結構)差 (使用者程式若呼叫到非必要原件, 則會由於 message-passing 發生模式切換[user-mode -> kernel-mode -> user-mode])
+```
