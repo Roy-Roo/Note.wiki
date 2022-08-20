@@ -777,3 +777,4 @@ layer N : 使用者層
 ```
 效能較單一核心(簡單結構)差 (使用者程式若呼叫到非必要原件, 則會由於 message-passing 發生模式切換[user-mode -> kernel-mode -> user-mode])
 ```
+
