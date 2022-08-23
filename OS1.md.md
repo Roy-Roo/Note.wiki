@@ -788,4 +788,21 @@ layer N : 使用者層
 
    * 核心內的模組(在 kernel-mode)可直接呼叫
 
-> 
+> 案例 : 
+
+   * Linux kernel module
+
+   * USB 插入可直接使用
+
+### Virtual Machine
+
+> 基本概念 : 
+
+   * 將一套硬體模擬成多套硬體, 可提供多套系統執行環境
+
+   * 模擬出的硬體為 virtual machine, 負責接收來自 OS 的機器指令
+
+   * VM Implementation 負責處理來自 VM 的指令再將其轉為真實的機器指令
+
+   * VM : user-mode 程式
+   * VM Implementation : kernel-mode 程式
