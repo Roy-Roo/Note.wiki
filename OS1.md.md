@@ -806,3 +806,129 @@ layer N : 使用者層
 
    * VM : user-mode 程式
    * VM Implementation : kernel-mode 程式
+
+> VM 實作方式 : 
+
+   * 概念1 : 利用 cpu-scheduling, virtual memory, virtual disk
+
+```
+cpu-scheduling : 利用 cpu 時間切割, 讓多 vm 可同時執行
+
+virtual memory : 讓 vm 自己為擁擠, 超過實體記憶體量
+
+virtual disk : 用實體 disk 以 file 型式虛擬定出多個假的 disk
+```
+
+   * 概念2 : 提供與原始硬體相同的介面
+
+   * 困難1 : 模擬真實機器上的功能
+
+   * 困難2 : 必須在 user-mode 下, 模擬出 dual-mode operation
+
+   * 如何在 user-mode 下, 模擬出 dual-mode operation
+
+```
+採用 virtual dual-mode
+     |
+     |- virtual user-mode-----|
+     |                        |- 均在 real user-mode
+     |- virtual kernel-mode --|
+```
+
+   * 當應用程式產生 trap, 則 VM 要處理 virtual dual-mode switch, 將 virtual user-mode 轉為 virtual kernel-mode
+
+> 架構 : 
+
+   * real machine : 
+
+```
+real user-mode   |  process
+-----------------|---------------
+                 |  kernel
+real kernel-mode |---------------
+                 |  Hardware
+```
+
+   * virtual machine :
+
+```
+real user-mode   |  process
+-----------------|---------------
+                 |  kernel
+real kernel-mode |---------------
+                 |  Hardware
+```
+
+> 分析 : 
+
+   * 優點 : 
+
+```
+協助作業系統(OS development)的開發, VM 上的 OS crash 不會造成 Host machine crash
+
+VM 彼此間不互相干擾, 無保護問題, VM 為 user-mode 程式(process), 由 Host OS 管理
+```
+
+   * 缺點 : 
+
+```
+指令處理時間長
+
+VM 效能較真實機器差 (資源必須共享)
+```
+
+### JVM (Java Virtual Machine) [不同 OS, JVM 版本不同]
+
+> 何謂 JAVA : 
+
+   * object-oriented language
+
+   * 採 class construct 規範 java 物件
+
+   * Java 程式碼由 class 組成, 副檔名為 .java
+
+> java bytecode : 
+
+   * java compiler 將 java 原始碼進行編譯, 產生 java bytecode
+
+   * 為中間碼(非可執行碼) intermediate code, not executable code
+
+   * 副檔名為 .class
+
+   * 由 JVM 執行產生結果
+
+> 組成 : 
+
+   * class loader + java interpreter 
+
+> 負責 : 
+
+   * 將 java bytecode 轉為真實機器的可執行碼(machine development)
+
+> 記憶體管理 : 
+
+   * 採用 Garbage collection (G.C)
+
+> 架構 : 
+
+```
+
+```
+
+### booting 系統載入 : 
+
+> 定義 : 
+
+   * 硬體取得 kernel 位置
+
+   * 將 kernel 載入 Hardware 執行
+
+   * 由電腦開機啟動到 OS 完成啟動程序之一連串步驟
+
+> booting procedure : 
+
+   * power-on (reset) 訊號傳給 cpu, 則跳到 BIOS 中的 bootstrap program 位置
+
+   * BIOS 執行 POST 程序(power-on-self-test), 將 boot sector 內的程式碼載入執行
+
+   * bootstrap program 啟動 OS
